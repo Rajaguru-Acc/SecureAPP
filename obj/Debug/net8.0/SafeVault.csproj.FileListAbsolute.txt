@@ -1,0 +1,8 @@
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.csproj.AssemblyReference.cache
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.AssemblyInfoInputs.cache
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.AssemblyInfo.cs
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.csproj.CoreCompileInputs.cache
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.RazorAssemblyInfo.cache
+C:\Users\r.jeevanantham\DotNet_Project\SecureApp\obj\Debug\net8.0\SafeVault.RazorAssemblyInfo.cs
