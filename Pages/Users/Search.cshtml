@@ -1,0 +1,26 @@
+@page
+@model SafeVault.Pages.Users.SearchModel
+@{
+    ViewData["Title"] = "Search User";
+}
+
+<h1>Search User</h1>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Username"></label>
+        <input asp-for="Username" class="form-control" />
+        <span asp-validation-for="Username" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Search</button>
+</form>
+
+@if (Model.User != null)
+{
+    <div class="alert alert-success mt-3">
+        <strong>User Found:</strong><br />
+        <b>ID:</b> @Model.User.UserID<br />
+        <b>Username:</b> @Html.Encode(Model.User.Username)<br />
+        <b>Email:</b> @Html.Encode(Model.User.Email)
+    </div>
+}
